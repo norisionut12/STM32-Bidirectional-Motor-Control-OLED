@@ -128,5 +128,5 @@ For the OLED I used the [stm32-ssd1306](https://github.com/afiskon/stm32-ssd1306
 
 - `Core/Src/main.c`: my code
 - `Core/Src/ssd1306.c` and `Core/Src/ssd1306_fonts.c`: the OLED library
-- `motor_var2.ioc`: the STM32CubeMX configuration
+- `motor_bidirectional_oled.ioc`: the STM32CubeMX configuration
 - `Drivers`: the HAL and CMSIS files from ST
