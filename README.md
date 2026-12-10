@@ -122,15 +122,7 @@ Other functions:
 - `motor_set_speed()` writes the PWM value in the CCR1 register of TIM1
 - `show_start_screen()` draws the start screen
 
-I wrote my code between the USER CODE BEGIN and USER CODE END comments. This way STM32CubeMX does not delete my code when I generate the code again from `motor_var2.ioc`.
-
 For the OLED I used the [stm32-ssd1306](https://github.com/afiskon/stm32-ssd1306) library. Its settings are in `Core/Inc/ssd1306_conf.h`.
-
-## How to run the project
-
-1. Open STM32CubeIDE and import the project: File > Import > General > Existing Projects into Workspace.
-2. Build the project and run it on the Nucleo-L476RG board.
-3. Connect the parts like in the Pins section.
 
 ## Files
 
