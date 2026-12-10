@@ -15,12 +15,6 @@
   *     3. show the speed, a bar, the direction and the values on the OLED
   *     4. wait 100 ms
   *
-  * About this file:
-  *   STM32CubeMX makes this file from motor_var2.ioc. My code is between the
-  *   "USER CODE BEGIN" and "USER CODE END" comments. When I press GENERATE CODE
-  *   in CubeMX, it keeps the code between these comments and writes the rest
-  *   again.
-  *
   * The texts on the OLED are in Romanian, like in the video:
   *   Viteza = speed, INAINTE = forward, INAPOI = backward.
   *
@@ -92,8 +86,6 @@ UART_HandleTypeDef huart2;
 
 /* USER CODE BEGIN PV */
 
-/* The values of the system. They are global variables, so I can also see them
- * live in the STM32CubeIDE debugger (in the Live Expressions window). */
 uint32_t   adc_value     = 0;            /* value read from the potentiometer: 0 to 4095 */
 uint32_t   pwm_value     = 0;            /* value written in TIM1 CCR1: 0 to 1000 */
 uint32_t   speed_percent = 0;            /* speed shown on the OLED: 0 to 100 % */
